@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lxkas Bot</title>
+    <style>
+      :root {
+        --bg: #0a0a13;
+        --panel: rgba(16, 16, 34, 0.84);
+        --line: rgba(255, 255, 255, 0.12);
+        --text: #f5f7ff;
+        --muted: #c6c9e2;
+        --pink: #ff45da;
+        --blue: #52d7ff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(circle at top left, rgba(82, 215, 255, 0.2), transparent 30%),
+          radial-gradient(circle at top right, rgba(255, 69, 218, 0.22), transparent 34%),
+          linear-gradient(145deg, #05050a, #0b0b18 45%, #12051e);
+      }
+
+      .wrap {
+        width: min(960px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 32px 0 56px;
+      }
+
+      .hero,
+      .panel {
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        background: var(--panel);
+        backdrop-filter: blur(12px);
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+      }
+
+      .hero {
+        padding: 40px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero::after {
+        content: "";
+        position: absolute;
+        inset: auto -60px -80px auto;
+        width: 240px;
+        height: 240px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(255, 69, 218, 0.35), transparent 65%);
+      }
+
+      .eyebrow {
+        display: inline-block;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.08);
+        color: var(--muted);
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        font-size: 12px;
+      }
+
+      h1 {
+        margin: 18px 0 12px;
+        font-size: clamp(38px, 6vw, 64px);
+        line-height: 0.95;
+      }
+
+      .gradient {
+        background: linear-gradient(90deg, var(--blue), var(--pink));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+
+      p {
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      .grid {
+        display: grid;
+        gap: 18px;
+        margin-top: 20px;
+      }
+
+      @media (min-width: 760px) {
+        .grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      .panel {
+        padding: 24px;
+      }
+
+      h2 {
+        margin: 0 0 10px;
+        font-size: 22px;
+      }
+
+      ul {
+        margin: 14px 0 0;
+        padding-left: 18px;
+        color: var(--muted);
+        line-height: 1.7;
+      }
+
+      a {
+        color: var(--blue);
+      }
+
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 22px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 18px;
+        border-radius: 999px;
+        text-decoration: none;
+        font-weight: 600;
+        color: #060611;
+        background: linear-gradient(90deg, var(--blue), var(--pink));
+      }
+
+      .muted-link {
+        color: var(--muted);
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <span class="eyebrow">Lxkas Community</span>
+        <h1><span class="gradient">Lxkas Bot</span></h1>
+        <p>
+          Lxkas Bot is a community Discord bot used for welcome messages,
+          creator update notifications, moderation features, and social alerts
+          for connected creator accounts.
+        </p>
+        <div class="links">
+          <a class="button" href="./privacy.html">Privacy Policy</a>
+          <a class="muted-link" href="./terms.html">Terms of Service</a>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <h2>What This App Does</h2>
+          <p>
+            The app connects creator accounts to a Discord bot so community
+            members can receive automated updates when new creator content is
+            available.
+          </p>
+          <ul>
+            <li>Welcome messages and community onboarding</li>
+            <li>Moderation tools for staff members</li>
+            <li>Social update notifications in a Discord news channel</li>
+            <li>Limited profile and public content access when authorized</li>
+          </ul>
+        </article>
+
+        <article class="panel">
+          <h2>Important Links</h2>
+          <p>
+            These pages are provided for app review and public policy access.
+          </p>
+          <ul>
+            <li><a href="./privacy.html">Privacy Policy</a></li>
+            <li><a href="./terms.html">Terms of Service</a></li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
